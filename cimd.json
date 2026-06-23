@@ -1,5 +1,5 @@
 {
-  "client_id": "https://github.io/fbgoode/cimd-app/cimd.json",
+  "client_id": "https://fbgoode.github.io/cimd-app/cimd.json",
   "client_name": "Demo CIMD client",
   "token_endpoint_auth_method": "none",
   "redirect_uris": [
